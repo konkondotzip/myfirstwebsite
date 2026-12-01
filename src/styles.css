@@ -1,31 +1,3 @@
-@font-face {
-  font-family: lib-serif;
-  src: url(/fox-and-stick/assets/font/LiberationSerif-Regular.ttf);
-  font-style: normal;
-  font-weight: normal;
-}
-
-@font-face {
-  font-family: lib-serif;
-  src: url(/fox-and-stick/assets/font/LiberationSerif-Italic.ttf);
-  font-style: italic;
-  font-weight: normal;
-}
-
-@font-face {
-  font-family: lib-serif;
-  src: url(/fox-and-stick/assets/font/LiberationSerif-Bold.ttf);
-  font-style: normal;
-  font-weight: bold;
-}
-
-@font-face {
-  font-family: lib-serif;
-  src: url(/fox-and-stick/assets/font/LiberationSerif-BoldItalic.ttf);
-  font-style: italic;
-  font-weight: bold;
-}
-
 :root {
   --color-dark: #2e1e15;
   --color-bright: #fee1d8;
@@ -87,7 +59,7 @@ h1 {
 
 html {
   background-color: var(--color-bg);
-  font-family: 'Fira Code', 'JetBrains Mono', 'Consolas', 'Courier New', monospace;
+  font-family: 'Fantasque Sans M Nerd Font', 'Consolas', 'Courier New', monospace;
   color: var(--color-fg);
   --div-width: clamp(500px, 70%, 1000px);
   --font-size: 12pt;
@@ -95,8 +67,31 @@ html {
 }
 
 @font-face {
-  font-family: 'Fira Code';
-  src: url('../public/assets/font/FiraCode.ttf') format('truetype');
+  font-family: 'Fantasque Sans M Nerd Font';
+  src: url('../public/assets/font/FantasqueSansMNerdFont-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Fantasque Sans M Nerd Font';
+  src: url('../public/assets/font/FantasqueSansMNerdFont-Bold.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Fantasque Sans M Nerd Font';
+  src: url('../public/assets/font/FantasqueSansMNerdFont-Italic.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Fantasque Sans M Nerd Font';
+  src: url('../public/assets/font/FantasqueSansMNerdFont-BoldItalic.woff2') format('woff2');
+  font-weight: bold;
+  font-style: italic;
 }
 
 select, button, input, textarea {

@@ -11,5 +11,8 @@ import { RouterLink } from '@angular/router';
 export class StoriesComponent {
   title: string = "Konkon's Stories";
 
-  foxChapters = Array(2).fill(0).map((_, i) => i + 1);
+  foxChapters: Map<number, string> = new Map([
+    [1, 'The Gorge Below'],
+    [2, 'Heading Home']
+  ]);
 }

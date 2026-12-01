@@ -2,15 +2,22 @@
   padding-bottom: 100px;
 }
 
+.title {
+  font-size: 1.5em;
+  margin: 0;
+}
+
 .title-bar-content {
+  display: inline-flex;
+  position: fixed;
   justify-content: space-between;
-  display: flex;
+  top: 0;
+  gap: auto;
+  padding-bottom: 10px;
+  align-items: center;
   background-image: linear-gradient(var(--color-bg) 90%, var(--color-orange));
   background-color: transparent;
-  position: fixed;
   width: 100%;
-  padding-top: 0;
-  top: 0;
   z-index: 999;
 }
 
@@ -27,39 +34,3 @@
   cursor: pointer;
   transform: rotate(360deg);
 }
-
-/* Style the list */
-ul.breadcrumb {
-  color: var(--color-fg);
-  position: fixed;
-  padding: 10px;
-  top: 20px;
-  left: 64px;
-  list-style: none;
-}
-
-/* Display list items side by side */
-ul.breadcrumb li {
-  display: inline;
-  font-weight: bold;
-  padding-right: 1ch;
-}
-
-/* Add a slash symbol (/) before/behind each list item */
-ul.breadcrumb li:before {
-  font-weight: normal;
-  color: var(--color-fg);
-  content: ">\00a0";
-}
-
-/* Add a color to all links inside the list */
-ul.breadcrumb li a {
-  color: var(--color-fg);
-  text-decoration: none;
-  font-weight: normal;
-}
-
-/* Add a color on mouse-over */
-ul.breadcrumb li a:hover {
-  text-decoration: underline;
-} 

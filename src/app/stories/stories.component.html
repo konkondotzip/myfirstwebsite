@@ -2,7 +2,7 @@
 
 <h2>The Fox and His Stick</h2>
 @for (foxChapter of foxChapters; track $index) {
-  <a [href]="'/fox-and-stick/chapter' + foxChapter + '.html'" class="link-button">
-    Chapter {{ foxChapter }}
+  <a [href]="'/fox-and-stick/chapter' + ($index + 1) + '.html'" class="link-button">
+    Chapter {{ $index + 1 }}: <br> {{ foxChapters.get($index + 1) }}
   </a>
 }
