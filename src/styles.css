@@ -121,6 +121,13 @@ p {
   width: fit-content;
 }
 
+.content {
+  max-width: 650px;
+  padding: 1rem;
+  margin: auto;
+  --div-width: 100%;
+}
+
 textarea {
   width: 50%;
   height: 100px;
@@ -196,7 +203,9 @@ footer {
 
 ul {
   display: block;
-  width: var(--div-width);
+  line-height: 1.5;
+  padding-left: 1rem;
+  width: calc(var(--div-width) - 1rem);
   margin: auto;
 }
 
