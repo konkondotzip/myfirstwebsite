@@ -1,0 +1,9 @@
+.content {
+  max-width: 650px;
+  padding: 1rem;
+  margin: auto;
+}
+
+.description {
+  --div-width: 100%;
+}

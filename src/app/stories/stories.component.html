@@ -1,8 +1,20 @@
 <app-main-logo [title]="title" />
 
-<h2>The Fox and His Stick</h2>
-@for (foxChapter of foxChapters; track $index) {
-  <a [href]="'/fox-and-stick/chapter' + ($index + 1) + '.html'" class="link-button">
-    Chapter {{ $index + 1 }}: <br> {{ foxChapters.get($index + 1) }}
-  </a>
-}
+<div class="content">
+  <h2>The Fox and His Stick</h2>
+  <div class="description">
+    <p>
+      Phineas the Delphox comes across a peculiar stick that claims to be a Serperior named Rudolph. Phineas goes out to
+      find a way to transform Rudolph back to normal.
+    </p>
+    <p>
+      Also readable on <a href="https://archiveofourown.org/users/konkondotzip">AO3</a>
+      and <a href="https://pmdfanfiction.com/story/fox-and-stick">PMDFF</a>!
+    </p>
+  </div>
+  @for (foxChapter of foxChapters; track $index) {
+    <a [href]="'/fox-and-stick/chapter' + ($index + 1) + '.html'" class="link-button">
+      Chapter {{ $index + 1 }}: <br> {{ foxChapters.get($index + 1) }}
+    </a>
+  }
+</div>

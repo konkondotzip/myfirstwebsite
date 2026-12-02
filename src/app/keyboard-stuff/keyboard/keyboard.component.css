@@ -9,6 +9,7 @@
 	background-color: var(--color-orange);
 	color: var(--color-fg);
 	gap: var(--gap-size);
+	--height: 1;
 }
 
 /* Größen der Tastatur */
@@ -58,6 +59,7 @@
 	grid-row: span 4;
 	background-image: var(--color-gradient);
 	text-align: center;
+  text-wrap: nowrap;
 }
 
 /* Tastengrößen in Ganzen; u1 = 4*4 Grid-Element (Quadrat), u125 = 5*4 Grid-Element */
@@ -120,6 +122,7 @@
 
 /* Numpad-Plus und -Enter */
 .numpad1by2 {
+	--height: calc(2 + var(--gap-size));
 	grid-column: span 4;
 	grid-row: span 8;
 }
@@ -131,6 +134,7 @@
 }
 
 .iso-enter {
+	--height: calc(2 + var(--gap-size));
 	grid-row: -17/span 8;
 	grid-column: span 6/61;
 }

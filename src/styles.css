@@ -112,6 +112,10 @@ body {
   margin: 0;
 }
 
+p {
+  line-height: 1.5;
+}
+
 .submit-button {
   font-size: small;
   width: fit-content;
